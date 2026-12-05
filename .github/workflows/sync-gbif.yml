@@ -32,7 +32,7 @@ jobs:
           sudo apt-get install -y libcurl4-openssl-dev libuv1-dev libssl-dev libxml2-dev \
             libgdal-dev libgeos-dev libproj-dev libudunits2-dev libsqlite3-dev \
             libfontconfig1-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev \
-            libpng-dev libtiff5-dev libjpeg-dev
+            libpng-dev libtiff-dev libjpeg-dev
 
       - name: Cache de paquetes R
         uses: actions/cache@v4
