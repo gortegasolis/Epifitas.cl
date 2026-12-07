@@ -1,89 +1,89 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-07",
   "observaciones": [
     {
-      "id": 417759348,
-      "observed_on": "2026-11-29",
-      "usuario": "navalov83",
-      "nombre": "Estrellita",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/769574525/medium.jpg"
-    },
-    {
-      "id": 417888123,
-      "observed_on": "2026-11-29",
-      "usuario": "danaegarridoh",
-      "nombre": "Griselinia racemosa",
-      "foto": "https://static.inaturalist.org/photos/769837529/medium.jpg"
-    },
-    {
-      "id": 417796812,
-      "observed_on": "2026-11-29",
-      "usuario": "jocelynheywood",
-      "nombre": "Hymenophyllum dentatum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/769649634/medium.jpg"
-    },
-    {
-      "id": 417690786,
-      "observed_on": "2026-11-29",
-      "usuario": "curamawida",
-      "nombre": "Chilean bellflower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/769443022/medium.jpg"
-    },
-    {
-      "id": 417670829,
-      "observed_on": "2026-11-29",
-      "usuario": "gonzalosorno",
-      "nombre": "Estrellita",
-      "foto": "https://static.inaturalist.org/photos/769401242/medium.jpg"
-    },
-    {
-      "id": 417755167,
-      "observed_on": "2026-11-28",
+      "id": 419035332,
+      "observed_on": "2026-12-06",
       "usuario": "bastiangarrido",
       "nombre": "Hymenophyllum cruentum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/769565948/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772151085/medium.jpg"
     },
     {
-      "id": 417754818,
-      "observed_on": "2026-11-28",
+      "id": 419036481,
+      "observed_on": "2026-12-06",
+      "usuario": "bastiangarrido",
+      "nombre": "Hymenophyllum dentatum",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772153516/medium.jpg"
+    },
+    {
+      "id": 419037099,
+      "observed_on": "2026-12-06",
+      "usuario": "bastiangarrido",
+      "nombre": "Hymenophyllum dicranotrichum",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772155041/medium.jpg"
+    },
+    {
+      "id": 419036919,
+      "observed_on": "2026-12-06",
       "usuario": "bastiangarrido",
       "nombre": "Hymenophyllum caudatum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/769565385/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772154584/medium.jpg"
     },
     {
-      "id": 417757546,
-      "observed_on": "2026-11-28",
+      "id": 419035609,
+      "observed_on": "2026-12-06",
       "usuario": "bastiangarrido",
-      "nombre": "Hydrangea serratifolia",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/769570983/medium.jpg"
+      "nombre": "Hymenophyllum peltatum",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772151765/medium.jpg"
     },
     {
-      "id": 417471579,
-      "observed_on": "2026-11-27",
-      "usuario": "leotempesta",
-      "nombre": "Chilean bellflower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/769007905/medium.jpg"
+      "id": 419109475,
+      "observed_on": "2026-12-06",
+      "usuario": "jmcancino",
+      "nombre": "Rhodostachys",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772299802/medium.jpg"
     },
     {
-      "id": 417118187,
-      "observed_on": "2026-11-26",
-      "usuario": "johannawalkley",
-      "nombre": "Luzuriaga polyphylla",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/768301529/medium.jpg"
+      "id": 419094910,
+      "observed_on": "2026-12-06",
+      "usuario": "vidalrussell",
+      "nombre": "Chilean Mitre Flower",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772279650/medium.jpg"
     },
     {
-      "id": 417118173,
-      "observed_on": "2026-11-26",
-      "usuario": "johannawalkley",
-      "nombre": "Hymenophyllum plicatum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/768301494/medium.jpg"
+      "id": 419094949,
+      "observed_on": "2026-12-06",
+      "usuario": "vidalrussell",
+      "nombre": "filmy ferns",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772279738/medium.jpg"
     },
     {
-      "id": 417118122,
-      "observed_on": "2026-11-26",
-      "usuario": "johannawalkley",
-      "nombre": "climbing Chilean pitcher flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/768301428/medium.jpg"
+      "id": 419095063,
+      "observed_on": "2026-12-06",
+      "usuario": "vidalrussell",
+      "nombre": "Griselinia racemosa",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772279896/medium.jpg"
+    },
+    {
+      "id": 419109410,
+      "observed_on": "2026-12-06",
+      "usuario": "jmcancino",
+      "nombre": "Rhodostachys",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772296122/medium.jpg"
+    },
+    {
+      "id": 419109390,
+      "observed_on": "2026-12-06",
+      "usuario": "jmcancino",
+      "nombre": "Rhodostachys",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772295733/medium.jpg"
+    },
+    {
+      "id": 419109368,
+      "observed_on": "2026-12-06",
+      "usuario": "jmcancino",
+      "nombre": "Fascicularia",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772295170/medium.jpg"
     }
   ]
 }
