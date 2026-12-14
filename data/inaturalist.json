@@ -1,89 +1,89 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-14",
   "observaciones": [
     {
-      "id": 419035332,
-      "observed_on": "2026-12-06",
-      "usuario": "bastiangarrido",
-      "nombre": "Hymenophyllum cruentum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772151085/medium.jpg"
-    },
-    {
-      "id": 419036481,
-      "observed_on": "2026-12-06",
-      "usuario": "bastiangarrido",
-      "nombre": "Hymenophyllum dentatum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772153516/medium.jpg"
-    },
-    {
-      "id": 419037099,
-      "observed_on": "2026-12-06",
-      "usuario": "bastiangarrido",
-      "nombre": "Hymenophyllum dicranotrichum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772155041/medium.jpg"
-    },
-    {
-      "id": 419036919,
-      "observed_on": "2026-12-06",
-      "usuario": "bastiangarrido",
-      "nombre": "Hymenophyllum caudatum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772154584/medium.jpg"
-    },
-    {
-      "id": 419035609,
-      "observed_on": "2026-12-06",
-      "usuario": "bastiangarrido",
-      "nombre": "Hymenophyllum peltatum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772151765/medium.jpg"
-    },
-    {
-      "id": 419109475,
-      "observed_on": "2026-12-06",
-      "usuario": "jmcancino",
-      "nombre": "Rhodostachys",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772299802/medium.jpg"
-    },
-    {
-      "id": 419094910,
-      "observed_on": "2026-12-06",
-      "usuario": "vidalrussell",
+      "id": 420232245,
+      "observed_on": "2026-12-14",
+      "usuario": "catalina09",
       "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772279650/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774609382/medium.jpg"
     },
     {
-      "id": 419094949,
-      "observed_on": "2026-12-06",
-      "usuario": "vidalrussell",
-      "nombre": "filmy ferns",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772279738/medium.jpg"
+      "id": 420229582,
+      "observed_on": "2026-12-14",
+      "usuario": "catalina09",
+      "nombre": "Chilean Mitre Flower",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774604407/medium.jpg"
     },
     {
-      "id": 419095063,
-      "observed_on": "2026-12-06",
-      "usuario": "vidalrussell",
-      "nombre": "Griselinia racemosa",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772279896/medium.jpg"
+      "id": 420227818,
+      "observed_on": "2026-12-14",
+      "usuario": "catalina09",
+      "nombre": "Asplenium dareoides",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774600568/medium.jpg"
     },
     {
-      "id": 419109410,
-      "observed_on": "2026-12-06",
-      "usuario": "jmcancino",
-      "nombre": "Rhodostachys",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772296122/medium.jpg"
+      "id": 420231526,
+      "observed_on": "2026-12-14",
+      "usuario": "hugofox",
+      "nombre": "coicopihue",
+      "foto": "https://static.inaturalist.org/photos/774607864/medium.jpg"
     },
     {
-      "id": 419109390,
-      "observed_on": "2026-12-06",
-      "usuario": "jmcancino",
-      "nombre": "Rhodostachys",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772295733/medium.jpg"
+      "id": 420092720,
+      "observed_on": "2026-12-13",
+      "usuario": "danielkennedy",
+      "nombre": "pilpil",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774325733/medium.jpg"
     },
     {
-      "id": 419109368,
-      "observed_on": "2026-12-06",
-      "usuario": "jmcancino",
-      "nombre": "Fascicularia",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/772295170/medium.jpg"
+      "id": 420108950,
+      "observed_on": "2026-12-13",
+      "usuario": "jurrien",
+      "nombre": "Asplenium dareoides",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774353912/medium.jpg"
+    },
+    {
+      "id": 420108949,
+      "observed_on": "2026-12-13",
+      "usuario": "jurrien",
+      "nombre": "Asplenium trilobum",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774353897/medium.jpg"
+    },
+    {
+      "id": 420108952,
+      "observed_on": "2026-12-13",
+      "usuario": "jurrien",
+      "nombre": "climbing Chilean pitcher flower",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774353822/medium.jpg"
+    },
+    {
+      "id": 420061377,
+      "observed_on": "2026-12-13",
+      "usuario": "christofer74201",
+      "nombre": "Synammia feuillei",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774259365/medium.jpg"
+    },
+    {
+      "id": 420062452,
+      "observed_on": "2026-12-13",
+      "usuario": "christofer74201",
+      "nombre": "Asplenium trilobum",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774261766/medium.jpg"
+    },
+    {
+      "id": 420215711,
+      "observed_on": "2026-12-13",
+      "usuario": "tanyasulikowski",
+      "nombre": "Luzuriaga radicans",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774574953/medium.jpg"
+    },
+    {
+      "id": 420215617,
+      "observed_on": "2026-12-13",
+      "usuario": "tanyasulikowski",
+      "nombre": "Chilean Mitre Flower",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774574680/medium.jpg"
     }
   ]
 }
