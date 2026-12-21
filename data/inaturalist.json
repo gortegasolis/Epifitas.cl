@@ -1,89 +1,89 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-21",
   "observaciones": [
     {
-      "id": 420232245,
-      "observed_on": "2026-12-14",
-      "usuario": "catalina09",
+      "id": 421085153,
+      "observed_on": "2026-12-20",
+      "usuario": "cristobal_pizarro",
+      "nombre": "Chilean bellflower",
+      "foto": "https://static.inaturalist.org/photos/776331418/medium.jpg"
+    },
+    {
+      "id": 421069784,
+      "observed_on": "2026-12-20",
+      "usuario": "dolcefarniente",
       "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774609382/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776299253/medium.jpg"
     },
     {
-      "id": 420229582,
-      "observed_on": "2026-12-14",
-      "usuario": "catalina09",
+      "id": 421046170,
+      "observed_on": "2026-12-20",
+      "usuario": "marcela_soledad",
       "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774604407/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776248483/medium.jpg"
     },
     {
-      "id": 420227818,
-      "observed_on": "2026-12-14",
-      "usuario": "catalina09",
-      "nombre": "Asplenium dareoides",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774600568/medium.jpg"
+      "id": 421045059,
+      "observed_on": "2026-12-20",
+      "usuario": "marcela_soledad",
+      "nombre": "Chilean Mitre Flower",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776246268/medium.jpg"
     },
     {
-      "id": 420231526,
-      "observed_on": "2026-12-14",
-      "usuario": "hugofox",
-      "nombre": "coicopihue",
-      "foto": "https://static.inaturalist.org/photos/774607864/medium.jpg"
+      "id": 420922690,
+      "observed_on": "2026-12-19",
+      "usuario": "merissa2",
+      "nombre": "Hydrangea serratifolia",
+      "foto": "https://static.inaturalist.org/photos/776003126/medium.jpg"
     },
     {
-      "id": 420092720,
-      "observed_on": "2026-12-13",
-      "usuario": "danielkennedy",
-      "nombre": "pilpil",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774325733/medium.jpg"
-    },
-    {
-      "id": 420108950,
-      "observed_on": "2026-12-13",
-      "usuario": "jurrien",
-      "nombre": "Asplenium dareoides",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774353912/medium.jpg"
-    },
-    {
-      "id": 420108949,
-      "observed_on": "2026-12-13",
-      "usuario": "jurrien",
-      "nombre": "Asplenium trilobum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774353897/medium.jpg"
-    },
-    {
-      "id": 420108952,
-      "observed_on": "2026-12-13",
-      "usuario": "jurrien",
+      "id": 421021534,
+      "observed_on": "2026-12-19",
+      "usuario": "sig-estay",
       "nombre": "climbing Chilean pitcher flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774353822/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776199167/medium.jpg"
     },
     {
-      "id": 420061377,
-      "observed_on": "2026-12-13",
-      "usuario": "christofer74201",
-      "nombre": "Synammia feuillei",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774259365/medium.jpg"
+      "id": 420965711,
+      "observed_on": "2026-12-19",
+      "usuario": "floranielol",
+      "nombre": "climbing Chilean pitcher flower",
+      "foto": "https://static.inaturalist.org/photos/776085272/medium.jpg"
     },
     {
-      "id": 420062452,
-      "observed_on": "2026-12-13",
-      "usuario": "christofer74201",
-      "nombre": "Asplenium trilobum",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774261766/medium.jpg"
+      "id": 420965990,
+      "observed_on": "2026-12-19",
+      "usuario": "floranielol",
+      "nombre": "Asplenium dareoides",
+      "foto": "https://static.inaturalist.org/photos/776085902/medium.jpg"
     },
     {
-      "id": 420215711,
-      "observed_on": "2026-12-13",
-      "usuario": "tanyasulikowski",
-      "nombre": "Luzuriaga radicans",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774574953/medium.jpg"
-    },
-    {
-      "id": 420215617,
-      "observed_on": "2026-12-13",
-      "usuario": "tanyasulikowski",
+      "id": 421101980,
+      "observed_on": "2026-12-19",
+      "usuario": "gabicontrerasb",
       "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/774574680/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776367270/medium.jpg"
+    },
+    {
+      "id": 420801550,
+      "observed_on": "2026-12-18",
+      "usuario": "curamawida",
+      "nombre": "Chilean bellflower",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/775759132/medium.jpg"
+    },
+    {
+      "id": 420790972,
+      "observed_on": "2026-12-18",
+      "usuario": "cristobal43698",
+      "nombre": "Chilean bellflower",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/775736454/medium.jpg"
+    },
+    {
+      "id": 420811601,
+      "observed_on": "2026-12-18",
+      "usuario": "daniela1689",
+      "nombre": "climbing Chilean pitcher flower",
+      "foto": "https://static.inaturalist.org/photos/775780295/medium.jpg"
     }
   ]
 }
