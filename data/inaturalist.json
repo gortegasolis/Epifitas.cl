@@ -1,89 +1,89 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-28",
   "observaciones": [
     {
-      "id": 421085153,
-      "observed_on": "2026-12-20",
-      "usuario": "cristobal_pizarro",
+      "id": 422159893,
+      "observed_on": "2026-12-27",
+      "usuario": "mariajose69861",
+      "nombre": "pilpil",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778545457/medium.jpg"
+    },
+    {
+      "id": 422161060,
+      "observed_on": "2026-12-27",
+      "usuario": "mariajose69861",
       "nombre": "Chilean bellflower",
-      "foto": "https://static.inaturalist.org/photos/776331418/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778547373/medium.jpg"
     },
     {
-      "id": 421069784,
-      "observed_on": "2026-12-20",
-      "usuario": "dolcefarniente",
-      "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776299253/medium.jpg"
-    },
-    {
-      "id": 421046170,
-      "observed_on": "2026-12-20",
-      "usuario": "marcela_soledad",
-      "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776248483/medium.jpg"
-    },
-    {
-      "id": 421045059,
-      "observed_on": "2026-12-20",
-      "usuario": "marcela_soledad",
-      "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776246268/medium.jpg"
-    },
-    {
-      "id": 420922690,
-      "observed_on": "2026-12-19",
-      "usuario": "merissa2",
-      "nombre": "Hydrangea serratifolia",
-      "foto": "https://static.inaturalist.org/photos/776003126/medium.jpg"
-    },
-    {
-      "id": 421021534,
-      "observed_on": "2026-12-19",
-      "usuario": "sig-estay",
-      "nombre": "climbing Chilean pitcher flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776199167/medium.jpg"
-    },
-    {
-      "id": 420965711,
-      "observed_on": "2026-12-19",
-      "usuario": "floranielol",
-      "nombre": "climbing Chilean pitcher flower",
-      "foto": "https://static.inaturalist.org/photos/776085272/medium.jpg"
-    },
-    {
-      "id": 420965990,
-      "observed_on": "2026-12-19",
-      "usuario": "floranielol",
-      "nombre": "Asplenium dareoides",
-      "foto": "https://static.inaturalist.org/photos/776085902/medium.jpg"
-    },
-    {
-      "id": 421101980,
-      "observed_on": "2026-12-19",
-      "usuario": "gabicontrerasb",
-      "nombre": "Chilean Mitre Flower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/776367270/medium.jpg"
-    },
-    {
-      "id": 420801550,
-      "observed_on": "2026-12-18",
-      "usuario": "curamawida",
+      "id": 422201383,
+      "observed_on": "2026-12-27",
+      "usuario": "drakozka",
       "nombre": "Chilean bellflower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/775759132/medium.jpg"
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778632256/medium.jpg"
     },
     {
-      "id": 420790972,
-      "observed_on": "2026-12-18",
-      "usuario": "cristobal43698",
-      "nombre": "Chilean bellflower",
-      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/775736454/medium.jpg"
+      "id": 422217506,
+      "observed_on": "2026-12-27",
+      "usuario": "olwhaley",
+      "nombre": "Chilean Mitre Flower",
+      "foto": "https://static.inaturalist.org/photos/778667200/medium.jpg"
     },
     {
-      "id": 420811601,
-      "observed_on": "2026-12-18",
-      "usuario": "daniela1689",
+      "id": 422218003,
+      "observed_on": "2026-12-27",
+      "usuario": "olwhaley",
       "nombre": "climbing Chilean pitcher flower",
-      "foto": "https://static.inaturalist.org/photos/775780295/medium.jpg"
+      "foto": "https://static.inaturalist.org/photos/778667992/medium.jpg"
+    },
+    {
+      "id": 422157366,
+      "observed_on": "2026-12-27",
+      "usuario": "holawa",
+      "nombre": "Estrellita",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778539246/medium.jpg"
+    },
+    {
+      "id": 422188896,
+      "observed_on": "2026-12-27",
+      "usuario": "sayen_danae",
+      "nombre": "coicopihue",
+      "foto": "https://static.inaturalist.org/photos/778604227/medium.jpg"
+    },
+    {
+      "id": 422146598,
+      "observed_on": "2026-12-27",
+      "usuario": "mattb23",
+      "nombre": "Estrellita",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778517979/medium.jpg"
+    },
+    {
+      "id": 422146791,
+      "observed_on": "2026-12-27",
+      "usuario": "mattb23",
+      "nombre": "Luzuriaga polyphylla",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778518217/medium.jpg"
+    },
+    {
+      "id": 422147139,
+      "observed_on": "2026-12-27",
+      "usuario": "mattb23",
+      "nombre": "Hymenophyllum dentatum",
+      "foto": "https://inaturalist-open-data.s3.amazonaws.com/photos/778518950/medium.jpg"
+    },
+    {
+      "id": 422189437,
+      "observed_on": "2026-12-27",
+      "usuario": "sayen_danae",
+      "nombre": "Chilean Mitre Flower",
+      "foto": "https://static.inaturalist.org/photos/778605469/medium.jpg"
+    },
+    {
+      "id": 422191363,
+      "observed_on": "2026-12-27",
+      "usuario": "sayen_danae",
+      "nombre": "Estrellita",
+      "foto": "https://static.inaturalist.org/photos/778609558/medium.jpg"
     }
   ]
 }
